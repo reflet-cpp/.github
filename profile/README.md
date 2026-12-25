@@ -7,7 +7,8 @@ Reflet is a creative-coding 2D UI and vector graphics engine in modern C++ — b
 - **[`reflet`](https://github.com/reflet-cpp/reflet)** — Core 2D UI & vector graphics engine (Canvas, SDF/MTSDF, render nodes, VFX, compute, animation, windowing, and built-in kits).
 - **[`reflet-material`](https://github.com/reflet-cpp/reflet-material)** — Material 2, Material 3 & Expressive design system kit with HCT dynamic color and variable icons/fonts.
 - **[`reflet-cupertino`](https://github.com/reflet-cpp/reflet-cupertino)** — Apple Cupertino & Liquid Glass design system kit.
-- **[`reflet-ota`](https://github.com/reflet-cpp/reflet-ota)** — Contract-driven OTA updates with A/B rollback and Ed25519 signature verification.
+- **[`reflet-ota`](https://github.com/reflet-cpp/reflet-ota)** — Contract-driven OTA updates with A/B rollback, Zstd/LZMA delta patching, and Ed25519 signature verification.
+- **[`reflet-ota-server`](https://github.com/reflet-cpp/reflet-ota-server)** — Self-hostable TypeScript/Bun OTA patch server with Ed25519 verification, staged rollouts, and GitHub Releases storage.
 - **[`reflet-cli`](https://github.com/reflet-cpp/reflet-cli)** — Developer CLI for scaffolding, asset stripping, font baking, bundling, and OTA patch releases.
 - **[`reflet-registry`](https://github.com/reflet-cpp/reflet-registry)** — Official kit catalog powering `reflet kit`.
 

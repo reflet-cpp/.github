@@ -6,7 +6,7 @@ body:
     id: component
     attributes:
       label: Component / kit
-      placeholder: e.g. reflet_graphics, reflet-material, reflet-cli, fpak
+      placeholder: e.g. reflet_graphics, reflet-material, reflet-buildtools, fpak
     validations:
       required: true
   - type: input

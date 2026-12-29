@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="40" viewBox="0 0 132 40" fill="none">
+  <path d="M12.5 6H24C26.7614 6 29 8.23858 29 11V22.5H24.7V11C24.7 10.6134 24.3866 10.3 24 10.3H12.5V6Z" fill="#0286FF"/>
+  <path d="M18.5 34H7C4.23858 34 2 31.7614 2 29V17.5H6.3V29C6.3 29.3866 6.6134 29.7 7 29.7H18.5V34Z" fill="#0286FF"/>
+  <text x="41" y="20" dominant-baseline="central" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.02em">Reflet</text>
+</svg>

@@ -9,13 +9,13 @@ Reflet is a modern C++ creative engine for building expressive, natively compile
 
 ## Get started with Reflet!
 
-To get up to speed quickly, start with our [getting started guide](https://github.com/reflet-cpp/reflet/blob/main/reflet_docs/guides/en/getting-started/get-started.md) — covering both the lightweight CMake + `refletc` setup and the full cross-platform workflow with `reflet` CLI.
+Start with our [getting started guide](https://github.com/reflet-cpp/reflet/blob/main/reflet_docs/guides/en/getting-started/get-started.md) for both the lightweight CMake + `refletc` setup and the full `reflet` CLI.
 
 To browse all engine guides, see the [documentation index](https://github.com/reflet-cpp/reflet/blob/main/reflet_docs/guides/en/index.md).
 
 ## Get involved!
 
-Contributions, ideas, and bug reports are always appreciated — start with our [contributing guide](https://github.com/reflet-cpp/.github/blob/main/CONTRIBUTING.md) and [security policy](https://github.com/reflet-cpp/.github/blob/main/SECURITY.md). 🍧 Come build with us!
+Contribute via our [contributing guide](https://github.com/reflet-cpp/.github/blob/main/CONTRIBUTING.md) and [security policy](https://github.com/reflet-cpp/.github/blob/main/SECURITY.md). 🍧 Come build with us!
 
 ## Repositories
 
@@ -25,7 +25,7 @@ Contributions, ideas, and bug reports are always appreciated — start with our 
 
 ### Toolchain & registry
 
-- [reflet-buildtools](https://github.com/reflet-cpp/reflet-buildtools): native C++23 developer CLI (`reflet`) and standalone lightweight build compiler (`refletc` via `-DREFLET_BUILD_COMPILER_ONLY=ON`) for shaders, fonts, assets, icons, `.fpak` bundles, and OTA patches — also ships prebuilt `bin/` host tools (`shaderc`, `msdf-atlas-gen`) and JSON `schemas/`.
+- [reflet-buildtools](https://github.com/reflet-cpp/reflet-buildtools): native C++23 CLI (`reflet`) and lightweight standalone compiler (`refletc`) for shaders, fonts, assets, icons, `.fpak` bundles, and OTA patches, plus prebuilt `bin/` host tools (`shaderc`, `msdf-atlas-gen`) and JSON `schemas/`.
 - [reflet-registry](https://github.com/reflet-cpp/reflet-registry): official kit and toolchain catalogs (`kits.json`, `toolchains.json`) powering `reflet kit` and `reflet setup`.
 
 ### Official kits
@@ -35,10 +35,10 @@ Contributions, ideas, and bug reports are always appreciated — start with our 
 - [reflet-cupertino](https://github.com/reflet-cpp/reflet-cupertino): Apple Cupertino and Liquid Glass design system kit for iOS, iPadOS, and macOS profiles.
 - [reflet-vfx](https://github.com/reflet-cpp/reflet-vfx): GPU visual effects, backdrop compositing, Dual Kawase / Frosted / Gaussian / progressive blur, bloom, glass and morph materials, CAS sharpening, and tone mapping.
 - [reflet-media](https://github.com/reflet-cpp/reflet-media): animated GIF, QOI, and TinyVG image and vector decoders.
-- [reflet-ota](https://github.com/reflet-cpp/reflet-ota): contract-driven over-the-air patch runtime with A/B rollback, LZ4/Zstd/LZMA delta decoding, and Ed25519 verification.
+- [reflet-ota](https://github.com/reflet-cpp/reflet-ota): contract-driven OTA patch runtime with A/B rollback, LZ4/Zstd/LZMA deltas, and Ed25519 verification.
 
 ### Libraries & services
 
 - [fpak](https://github.com/reflet-cpp/fpak): header-only `.fpak` v1 archive library (built-in LZ4, optional Zstd/LZMA compression & binary delta, CRC-32, SHA-256/HMAC, Ed25519, `OverlayStack`).
 - [fmts](https://github.com/reflet-cpp/fmts): header-only `.fmts` v1 MTSDF font atlas reader and serializer.
-- [reflet-ota-server](https://github.com/reflet-cpp/reflet-ota-server): self-hostable TypeScript/Bun OTA patch server with Ed25519 verification, staged rollouts, and GitHub Releases storage.
+- [reflet-ota-server](https://github.com/reflet-cpp/reflet-ota-server): self-hostable TypeScript/Bun OTA patch server with Ed25519 verification and staged rollouts.

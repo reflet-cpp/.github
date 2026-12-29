@@ -19,13 +19,14 @@ To browse all guides, see the [documentation index](https://github.com/reflet-cp
 
 ## Get involved!
 
-Contribute via our [contributing guide](https://github.com/reflet-cpp/.github/blob/main/CONTRIBUTING.md) and [security policy](https://github.com/reflet-cpp/.github/blob/main/SECURITY.md). 🍧 Come build with us!
+🍧 Come build with us! Start with our [contributing guide](https://github.com/reflet-cpp/.github/blob/main/CONTRIBUTING.md) and [security policy](https://github.com/reflet-cpp/.github/blob/main/SECURITY.md).
 
 ## Repositories
 
-### Core framework
+### Framework & samples
 
 - [reflet](https://github.com/reflet-cpp/reflet): the core C++ UI framework and 2D graphics engine (`Canvas`, retained `Frame` tree, SDF/MTSDF, compute pipelines, windowing, host attaching, and built-in kits). Start here.
+- [samples](https://github.com/reflet-cpp/samples): standalone example apps and demos (full showcase, Material studio, Cupertino gallery, VFX morph, `.fpak` bundles, Linux overlay hook, and cross-platform CLI showcase).
 
 ### Toolchain & registry
 

@@ -1,7 +1,7 @@
 <p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reflet-cpp/.github/main/profile/assets/reflet-wordmark-dark.svg" />
-    <img src="https://raw.githubusercontent.com/reflet-cpp/.github/main/profile/assets/reflet-wordmark-light.svg" width="230" height="70" alt="Reflet" />
+    <img src="https://raw.githubusercontent.com/reflet-cpp/.github/main/profile/assets/reflet-wordmark-light.svg" width="274" height="88" alt="Reflet" />
   </picture>
 </p>
 

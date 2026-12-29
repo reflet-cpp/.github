@@ -1,17 +1,21 @@
-<p align="left">
+<p align="right">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reflet-cpp/.github/main/profile/assets/reflet-wordmark-dark.svg" />
-    <img src="https://raw.githubusercontent.com/reflet-cpp/.github/main/profile/assets/reflet-wordmark-light.svg" width="274" height="88" alt="Reflet" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reflet-cpp/.github/main/profile/assets/reflet-title-dark.svg" />
+    <img align="left" src="https://raw.githubusercontent.com/reflet-cpp/.github/main/profile/assets/reflet-title-light.svg" width="175" height="84" alt="Reflet" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reflet-cpp/.github/main/profile/assets/reflet-mark-dark.svg" />
+    <img src="https://raw.githubusercontent.com/reflet-cpp/.github/main/profile/assets/reflet-mark-light.svg" width="66" height="84" alt="Reflet logo" />
   </picture>
 </p>
 
-Reflet is a modern C++ creative engine for building expressive, natively compiled 2D graphics and user interfaces for desktop, mobile, web, and embedded devices from a single codebase.
+Reflet is an open-source C++ UI framework and 2D graphics engine for crafting expressive, GPU-accelerated applications across desktop, mobile, web, and embedded devices from one codebase.
 
 ## Get started with Reflet!
 
 Start with our [getting started guide](https://github.com/reflet-cpp/reflet/blob/main/reflet_docs/guides/en/getting-started/get-started.md) for both the lightweight CMake + `refletc` setup and the full `reflet` CLI.
 
-To browse all engine guides, see the [documentation index](https://github.com/reflet-cpp/reflet/blob/main/reflet_docs/guides/en/index.md).
+To browse all guides, see the [documentation index](https://github.com/reflet-cpp/reflet/blob/main/reflet_docs/guides/en/index.md).
 
 ## Get involved!
 
@@ -19,9 +23,9 @@ Contribute via our [contributing guide](https://github.com/reflet-cpp/.github/bl
 
 ## Repositories
 
-### Engine
+### Core framework
 
-- [reflet](https://github.com/reflet-cpp/reflet): the core creative 2D UI & vector graphics engine (`Canvas`, retained `Frame` tree, SDF/MTSDF, compute pipelines, windowing, host attaching, and built-in kits). Start here.
+- [reflet](https://github.com/reflet-cpp/reflet): the core C++ UI framework and 2D graphics engine (`Canvas`, retained `Frame` tree, SDF/MTSDF, compute pipelines, windowing, host attaching, and built-in kits). Start here.
 
 ### Toolchain & registry
 

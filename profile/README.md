@@ -5,27 +5,27 @@
   </picture>
 </p>
 
-Reflet is a modern C++ (C++20/23/26/29) 2D UI and vector graphics engine for building natively compiled, cross-platform applications for desktop, mobile, web, and embedded devices from a single codebase — built on bgfx, FreeType, and msdfgen.
+Reflet is a modern C++ creative engine for building expressive, natively compiled 2D graphics and user interfaces for desktop, mobile, web, and embedded devices from a single codebase.
 
-## Get started
+## Get started with Reflet!
 
-To explore the engine and documentation, see [reflet](https://github.com/reflet-cpp/reflet) and the [documentation index](https://github.com/reflet-cpp/reflet/blob/main/reflet_docs/guides/en/index.md).
+To get up to speed quickly, start with our [getting started guide](https://github.com/reflet-cpp/reflet/blob/main/reflet_docs/guides/en/getting-started/get-started.md) — covering both the lightweight CMake + `refletc` setup and the full cross-platform workflow with `reflet` CLI.
 
-To scaffold a project, manage fonts/assets, or build cross-platform bundles, start with [reflet-buildtools](https://github.com/reflet-cpp/reflet-buildtools) and the [projects guide](https://github.com/reflet-cpp/reflet-buildtools/blob/main/docs/projects-and-platforms.md).
+To browse all engine guides, see the [documentation index](https://github.com/reflet-cpp/reflet/blob/main/reflet_docs/guides/en/index.md).
 
-## Get involved
+## Get involved!
 
-Contributions and bug reports are welcome — see the [contributing guide](https://github.com/reflet-cpp/.github/blob/main/CONTRIBUTING.md) and [security policy](https://github.com/reflet-cpp/.github/blob/main/SECURITY.md).
+Contributions, ideas, and bug reports are always appreciated — start with our [contributing guide](https://github.com/reflet-cpp/.github/blob/main/CONTRIBUTING.md) and [security policy](https://github.com/reflet-cpp/.github/blob/main/SECURITY.md). 🍧 Come build with us!
 
 ## Repositories
 
 ### Engine
 
-- [reflet](https://github.com/reflet-cpp/reflet): core 2D UI and vector graphics engine (`Canvas`, retained `Frame` tree, SDF/MTSDF, compute pipelines, windowing, host attaching, and built-in `Foundation`, `Interaction`, `Diagnostics`, and `Compute` kits). Start here.
+- [reflet](https://github.com/reflet-cpp/reflet): the core creative 2D UI & vector graphics engine (`Canvas`, retained `Frame` tree, SDF/MTSDF, compute pipelines, windowing, host attaching, and built-in kits). Start here.
 
 ### Toolchain & registry
 
-- [reflet-buildtools](https://github.com/reflet-cpp/reflet-buildtools): native C++23 developer CLI (`reflet`) and offline build compiler (`refletc`) for shaders, fonts, assets, icons, `.fpak` bundles, and OTA patches — also ships prebuilt `bin/` host tools (`shaderc`, `msdf-atlas-gen`) and JSON `schemas/`.
+- [reflet-buildtools](https://github.com/reflet-cpp/reflet-buildtools): native C++23 developer CLI (`reflet`) and standalone lightweight build compiler (`refletc` via `-DREFLET_BUILD_COMPILER_ONLY=ON`) for shaders, fonts, assets, icons, `.fpak` bundles, and OTA patches — also ships prebuilt `bin/` host tools (`shaderc`, `msdf-atlas-gen`) and JSON `schemas/`.
 - [reflet-registry](https://github.com/reflet-cpp/reflet-registry): official kit and toolchain catalogs (`kits.json`, `toolchains.json`) powering `reflet kit` and `reflet setup`.
 
 ### Official kits
@@ -39,6 +39,6 @@ Contributions and bug reports are welcome — see the [contributing guide](https
 
 ### Libraries & services
 
-- [fpak](https://github.com/reflet-cpp/fpak): header-only C++20/23/26 `.fpak` v1 archive library with built-in LZ4, optional Zstd/LZMA compression and binary delta, CRC-32, SHA-256/HMAC, Ed25519, and `OverlayStack`.
-- [fmts](https://github.com/reflet-cpp/fmts): header-only C++20/23/26 `.fmts` v1 MTSDF font atlas reader and serializer.
+- [fpak](https://github.com/reflet-cpp/fpak): header-only `.fpak` v1 archive library (built-in LZ4, optional Zstd/LZMA compression & binary delta, CRC-32, SHA-256/HMAC, Ed25519, `OverlayStack`).
+- [fmts](https://github.com/reflet-cpp/fmts): header-only `.fmts` v1 MTSDF font atlas reader and serializer.
 - [reflet-ota-server](https://github.com/reflet-cpp/reflet-ota-server): self-hostable TypeScript/Bun OTA patch server with Ed25519 verification, staged rollouts, and GitHub Releases storage.

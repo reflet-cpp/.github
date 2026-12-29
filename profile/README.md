@@ -42,8 +42,6 @@ To browse all guides, see the [documentation index](https://github.com/reflet-cp
 - [reflet-media](https://github.com/reflet-cpp/reflet-media): animated GIF, QOI, and TinyVG image and vector decoders.
 - [reflet-ota](https://github.com/reflet-cpp/reflet-ota): contract-driven OTA patch runtime with A/B rollback, LZ4/Zstd/LZMA deltas, and Ed25519 verification.
 
-### Libraries & services
+### Services
 
-- [fpak](https://github.com/reflet-cpp/fpak): header-only `.fpak` v1 archive library (built-in LZ4, optional Zstd/LZMA compression & binary delta, CRC-32, SHA-256/HMAC, Ed25519, `OverlayStack`).
-- [fmts](https://github.com/reflet-cpp/fmts): header-only `.fmts` v1 MTSDF font atlas reader and serializer.
 - [reflet-ota-server](https://github.com/reflet-cpp/reflet-ota-server): self-hostable TypeScript/Bun OTA patch server with Ed25519 verification and staged rollouts.
